@@ -2,16 +2,16 @@
 
 Bienvenido a este repositorio de ejemplo.
 
-## Descripcion
+## Descripción
 
-Este projecto es un punto de partida para aprender a usar Git y Github.
+Este proyecto es un punto de partida para aprender a usar Git y GitHub.
 
-## Como empezar
+## Cómo empezar
 
 1. Clona el repositorio
 2. Haz tus cambios
 3. Abre un Pull Request
 
-## Contributores
+## Contribuidores
 
-- Cualquiera puede contribuir!
+- ¡Cualquiera puede contribuir!
